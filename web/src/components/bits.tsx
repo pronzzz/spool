@@ -108,6 +108,25 @@ export function Logo({ size = 22 }: { size?: number }) {
   )
 }
 
+export function CoffeeLink() {
+  return (
+    <a
+      className="icon-btn"
+      href="https://buymeacoffee.com/navz.co"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Buy me a coffee"
+      title="Buy me a coffee"
+    >
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M2.75 6h7.5v3.75a3 3 0 0 1-3 3h-1.5a3 3 0 0 1-3-3z" />
+        <path d="M10.25 7h1a1.5 1.5 0 0 1 0 3h-1" />
+        <path d="M5.25 2.25v1.5M7.75 2.25v1.5" />
+      </svg>
+    </a>
+  )
+}
+
 export function ThemeToggle() {
   const [theme, setTheme] = useState<string | null>(() => document.documentElement.dataset.theme ?? null)
   const isDark = theme ? theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches

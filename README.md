@@ -11,6 +11,8 @@ Paste a link, pick MP3, M4A or MP4, press Spool — every video lands in a numbe
 
 [**getspool.vercel.app**](https://getspool.vercel.app) · [getspool.web.app](https://getspool.web.app) · [Try the demo](https://getspool.vercel.app/#app)
 
+<a href="https://buymeacoffee.com/navz.co"><img src="https://img.shields.io/badge/Buy_me_a_coffee-0F0F0D?style=flat-square&logo=buymeacoffee&logoColor=white" alt="Buy me a coffee" /></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.jpg" />
   <img src="docs/hero-light.jpg" alt="Spool: a cassette deck whose reels fill as the playlist downloads, above a link box" width="860" />
@@ -151,3 +153,5 @@ uploads, Creative Commons or public-domain work, or where the creator allows it.
 ## License
 
 [MIT](LICENSE) © Pranav Dwivedi
+
+If Spool saved you an afternoon, you can [buy me a coffee](https://buymeacoffee.com/navz.co).

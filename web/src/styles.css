@@ -269,7 +269,7 @@ p {
 }
 
 @media (max-width: 640px) {
-  .nav a:not(:last-of-type) {
+  .nav a[href^="#"] {
     display: none;
   }
 }
@@ -1235,6 +1235,10 @@ main {
   padding: 28px var(--gutter) 40px;
   border-top: 1px solid var(--line);
   font-size: 14px;
+}
+.foot-links {
+  display: inline-flex;
+  gap: 16px;
 }
 .foot-row {
   display: flex;

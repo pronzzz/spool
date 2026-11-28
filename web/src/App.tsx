@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { ComponentChildren } from 'preact'
 import Console from './components/Console'
 import Deck from './components/Deck'
-import { BlurText, CopyCommand, Logo, Reveal, ThemeToggle } from './components/bits'
+import { BlurText, CoffeeLink, CopyCommand, Logo, Reveal, ThemeToggle } from './components/bits'
 import { REPO, RUN, TOOLS, detectOS, type OS } from './lib/install'
 import { useSpool } from './lib/useSpool'
 
@@ -26,6 +26,7 @@ export default function App() {
           <a href={REPO} target="_blank" rel="noreferrer">
             GitHub<span aria-hidden="true">&nbsp;↗</span>
           </a>
+          <CoffeeLink />
           <ThemeToggle />
         </nav>
       </header>
@@ -151,9 +152,14 @@ export default function App() {
             </a>
             .
           </span>
-          <a href={REPO} target="_blank" rel="noreferrer">
-            Source ↗
-          </a>
+          <span className="foot-links">
+            <a href="https://buymeacoffee.com/navz.co" target="_blank" rel="noreferrer">
+              Buy me a coffee ↗
+            </a>
+            <a href={REPO} target="_blank" rel="noreferrer">
+              Source ↗
+            </a>
+          </span>
         </div>
       </footer>
     </>
